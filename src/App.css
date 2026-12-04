@@ -1,0 +1,28 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(0, 201, 255, 0.35);
+  color: #003366;
+}
+
+body {
+  margin: 0;
+  background: #f7fafc;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
